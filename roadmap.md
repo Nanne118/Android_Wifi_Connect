@@ -2,7 +2,7 @@
 
 Share saved Wi-Fi networks between a Windows or Linux laptop and an Android phone, in both directions, over Bluetooth or QR code.
 
-Status: QR sharing first. The Windows app (phase 1) is built and awaits testing with a real phone. Bluetooth and Shizuku are postponed. Last updated 2026-12-26.
+Status: QR sharing works in both directions between Windows and a Samsung Galaxy phone (tested 2026-12-26). Linux (phase 2) is next. Bluetooth and Shizuku are postponed. Last updated 2026-12-26.
 
 ## 1. Goals
 
@@ -97,21 +97,21 @@ The standard `WIFI:T:WPA;S:name;P:password;;` text, with `\ ; , " :` escaped [11
 
 Each phase ends with something that can be tested.
 
-### Phase 1: QR sharing on Windows (current)
+### Phase 1: QR sharing on Windows (goal reached)
 
 - [x] Shared network format and automated tests
 - [x] List saved networks and read a selected password
 - [x] Show a network as a QR code
 - [x] Scan a QR code with the webcam, or open an image of one
 - [x] Save a scanned network to Windows, asking before replacing one
-- [ ] Phone scans a code from the laptop
-- [ ] Webcam scans the phone's own Wi-Fi share code
+- [x] Phone scans a code from the laptop
+- [x] Webcam scans the phone's own Wi-Fi share code
 - [ ] Administrator prompt checked with a network the app did not save
 - [ ] WPA3 code checked with the phone
 
-**Done when:** one network goes each way between laptop and phone.
+**Done when:** one network goes each way between laptop and phone. Reached on 2026-12-26; the two open checks above remain.
 
-### Phase 2: QR sharing on Linux
+### Phase 2: QR sharing on Linux (next)
 - [ ] NetworkManager list, read and add, with its permission prompts checked
 - [ ] Webcam support tested
 - [ ] Clear message when NetworkManager is not in use
