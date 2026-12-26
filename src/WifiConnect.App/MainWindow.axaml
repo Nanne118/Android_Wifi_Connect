@@ -1,0 +1,17 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:app="using:WifiConnect.App"
+        x:Class="WifiConnect.App.MainWindow"
+        Title="Wifi Connect"
+        Width="860" Height="620" MinWidth="680" MinHeight="520">
+  <!-- XAML describes a user interface as a tree, much like HTML. Every tag creates a C# object and every attribute sets a property. x:Name gives the object a name to use in the .axaml.cs file. -->
+  <TabControl Margin="12">
+    <TabItem Header="Share">
+      <!-- "app:" refers to our own classes. See ShareView.axaml and ReceiveView.axaml. -->
+      <app:ShareView x:Name="Share" />
+    </TabItem>
+    <TabItem Header="Receive">
+      <app:ReceiveView x:Name="Receive" />
+    </TabItem>
+  </TabControl>
+</Window>

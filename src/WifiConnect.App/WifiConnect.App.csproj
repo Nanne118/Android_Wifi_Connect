@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>WifiConnect</AssemblyName>
+    <RootNamespace>WifiConnect.App</RootNamespace>
+    <!-- Self-contained, so the app and its elevated helper run without an installed .NET runtime. -->
+    <UseCurrentRuntimeIdentifier>true</UseCurrentRuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.2" />
+    <PackageReference Include="FlashCap" Version="1.14.0" />
+    <ProjectReference Include="../WifiConnect.Core/WifiConnect.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WifiConnect.App/WifiConnect.App.csproj" />
+    <Project Path="src/WifiConnect.Core/WifiConnect.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WifiConnect.Core.Tests/WifiConnect.Core.Tests.csproj" />
+  </Folder>
+</Solution>

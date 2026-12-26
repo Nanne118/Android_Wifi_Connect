@@ -1,0 +1,35 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="WifiConnect.App.ReceiveView">
+  <Grid ColumnDefinitions="*,280" ColumnSpacing="24" RowDefinitions="*,Auto" RowSpacing="12" Margin="0,16,0,0">
+    <!-- Left: the camera picture. A Panel stacks its children, so the picture covers the text "Camera is off". -->
+    <Border Background="#1A1A1A" CornerRadius="6" ClipToBounds="True">
+      <Panel>
+        <TextBlock x:Name="Placeholder" Text="Camera is off" Foreground="#CCCCCC"
+                   HorizontalAlignment="Center" VerticalAlignment="Center" />
+        <!-- Mirrored, so that moving the phone feels natural. Decoding uses the original image. -->
+        <Image x:Name="Preview" Stretch="Uniform" RenderTransform="scaleX(-1)"
+               AutomationProperties.Name="Camera preview" />
+      </Panel>
+    </Border>
+
+    <!-- Below it: the buttons. A StackPanel puts its children next to or below each other. -->
+    <StackPanel Grid.Row="1" Orientation="Horizontal" Spacing="8">
+      <Button x:Name="CameraButton" Classes="accent" Content="Start camera" />
+      <ComboBox x:Name="Cameras" MinWidth="160" IsVisible="False" AutomationProperties.Name="Camera" />
+      <Button x:Name="ImageButton" Content="Open image…" />
+    </StackPanel>
+
+    <!-- Right: what was scanned, and the button to save it. -->
+    <StackPanel Grid.Column="1" Spacing="12">
+      <TextBlock x:Name="NetworkName" Text="Scan a network" FontSize="22" TextWrapping="Wrap" />
+      <TextBlock x:Name="Details" TextWrapping="Wrap" IsVisible="False" />
+      <SelectableTextBlock x:Name="PasswordText" IsVisible="False" FontFamily="Consolas,monospace"
+                           TextWrapping="Wrap" />
+      <Button x:Name="PasswordButton" Content="Show password" IsVisible="False" />
+      <TextBlock x:Name="Message" TextWrapping="Wrap"
+                 Text="On your phone, open the Wi-Fi settings, choose a network and tap Share or QR code. Then hold the code in front of the camera." />
+      <Button x:Name="SaveButton" Classes="accent" Content="Save network" IsVisible="False" />
+    </StackPanel>
+  </Grid>
+</UserControl>

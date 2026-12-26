@@ -1,0 +1,9 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="WifiConnect.App.App"
+             RequestedThemeVariant="Default">
+  <!-- The look of all standard controls. "Default" above follows the light or dark mode of the system. -->
+  <Application.Styles>
+    <FluentTheme />
+  </Application.Styles>
+</Application>
